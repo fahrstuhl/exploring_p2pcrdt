@@ -1,0 +1,9 @@
+[package]
+name = "exploring_p2pcrdt"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+automerge = "0.7.4"
+autosurgeon = "0.10.1"
+serde_json = "1.0.149"
